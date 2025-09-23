@@ -2,6 +2,8 @@
 
 This repository contains an implementation of sequence-to-sequence models for transliteration, with both vanilla and attention-based architectures. The project is designed to transliterate text from Latin script to other writing systems, with a primary focus on Indic languages from the Dakshina dataset.
 
+WandB Report - https://api.wandb.ai/links/da24s009-indiam-institute-of-technology-madras/1626g70v
+
 ## Project Structure
 
 ```
